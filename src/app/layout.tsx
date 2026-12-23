@@ -14,9 +14,9 @@ const cabinet = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "nexo estudio | Web profesional, fotos y gestión de clientes para tu negocio — 490 €",
+  title: "nexo estudio | Web profesional para tu negocio — 490 € + IVA",
   description:
-    "Pack de inicio para negocios: web profesional, fotos, gestión de clientes, WhatsApp, Google Business y dominio. Todo listo en 10 días por 490 € + IVA. Sin permanencia.",
+    "¿Tu negocio no sale en Google? Te hacemos la web, las fotos y todo lo que necesitas para que te encuentren. 490 € + IVA. Lista en 10 días. Sin permanencia.",
 };
 
 export default function RootLayout({

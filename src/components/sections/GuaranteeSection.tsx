@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { ShieldCheck } from 'lucide-react';
 import { fadeUp } from '@/lib/animations';
+import Button from '@/components/ui/Button';
 import Container from '@/components/layout/Container';
 
 export default function GuaranteeSection() {
@@ -26,13 +27,19 @@ export default function GuaranteeSection() {
             className="mt-4 text-3xl md:text-4xl font-extrabold text-brand-dark"
             style={{ fontFamily: 'var(--font-cabinet)' }}
           >
-            Garantía de satisfacción
+            Si no te convence, te devolvemos el dinero
           </h2>
 
-          <p className="mt-4 text-lg text-brand-dark/70 max-w-xl leading-relaxed">
-            Si en los primeros 30 días no estás satisfecho con nuestro trabajo,
-            te devolvemos el 100% de tu inversión. Sin preguntas.
+          <p className="mt-4 text-lg text-brand-dark/80 max-w-xl leading-relaxed">
+            Tienes 30 días para probar tu web. Si no es lo que esperabas,
+            te devolvemos hasta el último céntimo. Así de simple.
           </p>
+
+          <div className="mt-8">
+            <Button href="#contacto" hasArrow>
+              Quiero mi web — Consulta gratis
+            </Button>
+          </div>
         </motion.div>
       </Container>
     </section>

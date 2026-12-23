@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 import { PORTFOLIO } from '@/lib/constants';
@@ -40,29 +41,27 @@ export default function PortfolioSection() {
                   <div className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
                   <div className="w-2.5 h-2.5 rounded-full bg-green-400" />
                 </div>
-                <div className="flex-1 bg-white/10 rounded-md px-3 py-1 text-white/50 text-xs truncate">
+                <div className="flex-1 bg-white/10 rounded-md px-3 py-1 text-white/60 text-xs truncate">
                   {project.url.replace('https://', '')}
                 </div>
                 <ExternalLink className="w-3.5 h-3.5 text-white/30 group-hover:text-brand-lime transition-colors" />
               </div>
 
-              {/* Screenshot area */}
-              <div className="relative h-48 md:h-56 bg-gradient-to-br from-brand-purple/5 to-brand-lime/5 flex items-center justify-center overflow-hidden">
-                <div className="text-center px-6">
-                  <p
-                    className="text-brand-purple font-extrabold text-2xl md:text-3xl"
-                    style={{ fontFamily: 'var(--font-cabinet)' }}
-                  >
-                    {project.name}
-                  </p>
-                  <p className="text-brand-dark/40 text-sm mt-2">{project.type}</p>
-                </div>
-                <div className="absolute inset-0 bg-brand-purple/0 group-hover:bg-brand-purple/5 transition-colors duration-300" />
+              {/* Real screenshot */}
+              <div className="relative h-48 md:h-56 overflow-hidden">
+                <Image
+                  src={project.image}
+                  alt={`Web de ${project.name}`}
+                  fill
+                  className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
 
               {/* Info */}
               <div className="p-6 md:p-8">
-                <p className="text-brand-dark/60 text-sm leading-relaxed">
+                <h3 className="text-brand-dark font-bold text-lg">{project.name}</h3>
+                <p className="text-brand-purple text-sm font-medium mt-0.5">{project.type}</p>
+                <p className="text-brand-dark/70 text-sm leading-relaxed mt-3">
                   {project.description}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-2">

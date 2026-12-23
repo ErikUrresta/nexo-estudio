@@ -11,7 +11,7 @@ export default function AddonsSection() {
     <section id="servicios" className="py-20 md:py-28">
       <Container>
         <SectionHeading
-          badge="Cuando tu negocio crezca"
+          badge="Cuando quieras más"
           title="Servicios adicionales"
           description="Empiezas con el pack de inicio y añades solo lo que necesites. Sin contratos largos."
         />

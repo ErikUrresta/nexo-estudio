@@ -2,42 +2,24 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Phone, Mail, Clock, Globe } from 'lucide-react';
+import { Phone, Mail, Clock } from 'lucide-react';
 import { staggerContainer, slideFromLeft, slideFromRight } from '@/lib/animations';
 import Container from '@/components/layout/Container';
 import SectionHeading from '@/components/ui/SectionHeading';
-import Button from '@/components/ui/Button';
-
-const SERVICE_OPTIONS = [
-  'Pack de Inicio (490 € + IVA)',
-  'Mantenimiento y soporte',
-  'Google Business y reseñas',
-  'Reservas online',
-  'Tienda online',
-  'Sesión de fotos extra',
-  'Redes sociales',
-  'Publicidad Google y Meta',
-  'No estoy seguro/a',
-];
 
 export default function ContactFormSection() {
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
     nombre: '',
-    email: '',
     telefono: '',
-    servicio: 'Pack de Inicio (490 € + IVA)',
-    mensaje: '',
     privacidad: false,
   });
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement>
   ) => {
     const target = e.target;
-    const value = target instanceof HTMLInputElement && target.type === 'checkbox'
-      ? target.checked
-      : target.value;
+    const value = target.type === 'checkbox' ? target.checked : target.value;
     setForm({ ...form, [target.name]: value });
   };
 
@@ -47,7 +29,7 @@ export default function ContactFormSection() {
   };
 
   const inputStyles =
-    'w-full bg-brand-cream border border-brand-dark/15 rounded-xl px-4 py-3.5 text-brand-dark placeholder:text-brand-dark/40 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all duration-200';
+    'w-full bg-brand-cream border border-brand-dark/15 rounded-xl px-4 py-4 text-brand-dark placeholder:text-brand-dark/40 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all duration-200 text-base';
 
   return (
     <section id="contacto" className="bg-brand-dark py-20 md:py-28">
@@ -63,7 +45,7 @@ export default function ContactFormSection() {
           <motion.div variants={slideFromLeft} className="flex-1 flex flex-col gap-8">
             <SectionHeading
               badge="Contacto"
-              title="Reserva 15 minutos y te enseñamos cómo quedaría tu web"
+              title="Cuéntanos qué necesitas"
               align="left"
               light
             />
@@ -74,7 +56,7 @@ export default function ContactFormSection() {
                   <Phone className="w-5 h-5 text-brand-lime" />
                 </div>
                 <div>
-                  <p className="text-white/50 text-sm">WhatsApp</p>
+                  <p className="text-white/60 text-sm">WhatsApp</p>
                   <p className="text-white font-semibold">+34 612 345 678</p>
                 </div>
               </div>
@@ -84,7 +66,7 @@ export default function ContactFormSection() {
                   <Mail className="w-5 h-5 text-brand-lime" />
                 </div>
                 <div>
-                  <p className="text-white/50 text-sm">Email</p>
+                  <p className="text-white/60 text-sm">Email</p>
                   <p className="text-white font-semibold">hola@nexoestudio.com</p>
                 </div>
               </div>
@@ -94,7 +76,7 @@ export default function ContactFormSection() {
                   <Clock className="w-5 h-5 text-brand-lime" />
                 </div>
                 <div>
-                  <p className="text-white/50 text-sm">Tiempo de respuesta</p>
+                  <p className="text-white/60 text-sm">Tiempo de respuesta</p>
                   <p className="text-white font-semibold">Menos de 2 horas</p>
                 </div>
               </div>
@@ -111,8 +93,8 @@ export default function ContactFormSection() {
                 <h3 className="mt-6 text-2xl font-bold text-brand-dark">
                   ¡Mensaje enviado!
                 </h3>
-                <p className="mt-3 text-brand-dark/60">
-                  Gracias por contactarnos. Te responderemos en menos de 2 horas.
+                <p className="mt-3 text-brand-dark/70">
+                  Gracias por contactarnos. Te respondemos en menos de 2 horas.
                 </p>
               </div>
             ) : (
@@ -122,7 +104,7 @@ export default function ContactFormSection() {
               >
                 <div>
                   <label htmlFor="nombre" className="block text-sm font-medium text-brand-dark mb-1.5">
-                    Nombre *
+                    Tu nombre *
                   </label>
                   <input
                     type="text"
@@ -131,87 +113,37 @@ export default function ContactFormSection() {
                     required
                     value={form.nombre}
                     onChange={handleChange}
-                    placeholder="Tu nombre"
+                    placeholder="¿Cómo te llamas?"
                     className={inputStyles}
                   />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label htmlFor="telefono" className="block text-sm font-medium text-brand-dark mb-1.5">
-                      Teléfono *
-                    </label>
-                    <input
-                      type="tel"
-                      id="telefono"
-                      name="telefono"
-                      required
-                      value={form.telefono}
-                      onChange={handleChange}
-                      placeholder="+34 600 000 000"
-                      className={inputStyles}
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="email" className="block text-sm font-medium text-brand-dark mb-1.5">
-                      Email <span className="text-brand-dark/40">(opcional)</span>
-                    </label>
-                    <input
-                      type="email"
-                      id="email"
-                      name="email"
-                      value={form.email}
-                      onChange={handleChange}
-                      placeholder="tu@email.com"
-                      className={inputStyles}
-                    />
-                  </div>
-                </div>
-
                 <div>
-                  <label htmlFor="servicio" className="block text-sm font-medium text-brand-dark mb-1.5">
-                    ¿Qué te interesa?
+                  <label htmlFor="telefono" className="block text-sm font-medium text-brand-dark mb-1.5">
+                    Tu teléfono *
                   </label>
-                  <select
-                    id="servicio"
-                    name="servicio"
-                    value={form.servicio}
+                  <input
+                    type="tel"
+                    id="telefono"
+                    name="telefono"
+                    required
+                    value={form.telefono}
                     onChange={handleChange}
+                    placeholder="+34 600 000 000"
                     className={inputStyles}
-                  >
-                    {SERVICE_OPTIONS.map((option) => (
-                      <option key={option} value={option}>
-                        {option}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label htmlFor="mensaje" className="block text-sm font-medium text-brand-dark mb-1.5">
-                    Mensaje <span className="text-brand-dark/40">(opcional)</span>
-                  </label>
-                  <textarea
-                    id="mensaje"
-                    name="mensaje"
-                    rows={3}
-                    value={form.mensaje}
-                    onChange={handleChange}
-                    placeholder="Cuéntanos sobre tu negocio..."
-                    className={`${inputStyles} resize-none`}
                   />
                 </div>
 
-                <label className="flex items-start gap-3 cursor-pointer">
+                <label className="flex items-start gap-3 cursor-pointer py-1">
                   <input
                     type="checkbox"
                     name="privacidad"
                     required
                     checked={form.privacidad}
                     onChange={handleChange}
-                    className="mt-1 w-4 h-4 accent-brand-purple"
+                    className="mt-0.5 w-5 h-5 accent-brand-purple"
                   />
-                  <span className="text-xs text-brand-dark/60 leading-relaxed">
+                  <span className="text-sm text-brand-dark/70 leading-relaxed">
                     He leído y acepto la{' '}
                     <a href="#" className="underline text-brand-purple">
                       política de privacidad
@@ -221,12 +153,12 @@ export default function ContactFormSection() {
 
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 cursor-pointer bg-brand-lime text-brand-dark hover:bg-brand-lime-hover hover:scale-[1.03] active:scale-[0.97] px-7 py-3.5 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-purple"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 cursor-pointer bg-brand-lime text-brand-dark hover:bg-brand-lime-hover hover:scale-[1.03] active:scale-[0.97] px-7 py-4 text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-purple"
                 >
-                  Reserva tu consulta gratis
+                  Quiero mi web — Consulta gratis
                 </button>
-                <p className="text-center text-xs text-brand-dark/40">
-                  Sin compromiso · Te respondemos en menos de 2 horas
+                <p className="text-center text-sm text-brand-dark/50">
+                  Sin compromiso · Te llamamos en menos de 2 horas
                 </p>
               </form>
             )}

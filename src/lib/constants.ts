@@ -1,6 +1,7 @@
 export const NAV_LINKS = [
   { label: 'Pack de Inicio', href: '#pack' },
   { label: 'Proceso', href: '#proceso' },
+  { label: 'Trabajos', href: '#trabajos' },
   { label: 'Nosotros', href: '#nosotros' },
   { label: 'Contacto', href: '#contacto' },
 ];
@@ -17,8 +18,8 @@ export const CORE_PACK_FEATURES = [
     icon: 'Camera' as const,
   },
   {
-    title: 'Gestión de clientes',
-    description: 'Cada solicitud queda registrada. Sabes quién te escribió, qué necesita y cuándo hacer seguimiento.',
+    title: 'Que no se te escape ningún cliente',
+    description: 'Cuando alguien te escribe por la web o WhatsApp, te llega un aviso. Tienes su nombre, qué quiere y si ya le contestaste. Como una agenda, pero que trabaja sola.',
     icon: 'Users' as const,
   },
   {
@@ -43,7 +44,7 @@ export const CORE_PACK_FEATURES = [
   },
   {
     title: 'Formación',
-    description: '30 minutos para aprender a usar el sistema de gestión y editar tu web.',
+    description: '30 minutos para aprender a usar todo y editar tu web.',
     icon: 'BookOpen' as const,
   },
 ];
@@ -54,9 +55,10 @@ export const PACK_VALUE_BREAKDOWN = [
   { item: 'Sistema de gestión de clientes', value: '500 €' },
   { item: 'Google Business optimizado', value: '200 €' },
   { item: 'Textos legales (RGPD)', value: '150 €' },
-  { item: 'Dominio y hosting (1 año)', value: '100 €' },
+  { item: 'Dominio + hosting (1 año)', value: '100 €' },
+  { item: 'Formación personalizada', value: '100 €' },
 ];
-export const PACK_TOTAL_VALUE = '2.450 €';
+export const PACK_TOTAL_VALUE = '2.550 €';
 export const PACK_PRICE = '490 €';
 
 export const PROCESS_STEPS = [
@@ -92,12 +94,16 @@ export const PROCESS_STEPS = [
 
 export const PROBLEMS_SOLUTIONS = [
   {
+    problem: '¿Te hicieron una web con el Kit Digital y ni tú la usas?',
+    solution: 'Web diseñada para tu negocio real, con tus fotos y que aparece cuando alguien busca lo que tú haces.',
+  },
+  {
     problem: 'Pierdes llamadas cuando estás trabajando.',
     solution: 'Formulario y botón de WhatsApp: los clientes te escriben a cualquier hora.',
   },
   {
     problem: 'Las solicitudes se pierden entre WhatsApp, libreta y email.',
-    solution: 'Sistema de gestión sencillo: cada cliente, presupuesto y seguimiento en un solo lugar.',
+    solution: 'Todo en un solo lugar: quién te escribió, qué necesita y si ya le contestaste.',
   },
   {
     problem: 'Tus fotos son del móvil y no muestran tu calidad.',
@@ -112,17 +118,17 @@ export const PROBLEMS_SOLUTIONS = [
 export const SOCIAL_PROOF = [
   {
     quote: 'Ahora me llegan solicitudes directamente desde Google. Antes dependía solo del boca a boca.',
-    name: 'Cliente de hostelería',
+    name: 'Mario, bar de tapas en Chamberí',
     result: '+200% solicitudes en 3 meses',
   },
   {
     quote: 'Lo mejor es que no tuve que hacer nada. Me hicieron las fotos, montaron la web y me enseñaron a usarla en media hora.',
-    name: 'Cliente de reformas',
+    name: 'Rubén, reformas en Getafe',
     result: 'Web lista en 8 días',
   },
   {
     quote: 'El sistema de gestión me avisa cuando alguien rellena el formulario. Ya no se me escapa ningún presupuesto.',
-    name: 'Cliente de estética',
+    name: 'Laura, centro de estética en Vallecas',
     result: '0 clientes perdidos',
   },
 ];
@@ -131,13 +137,17 @@ export const TEAM_MEMBERS = [
   {
     name: 'Yuli',
     initials: 'Y',
+    image: '/images/yuli.jpeg',
+    linkedin: 'https://www.linkedin.com/in/yuliana-como-1a661a233/',
     role: 'Fotografía y diseño web',
     description: 'Fotógrafa profesional. Hace que tu negocio se vea en internet tan bien como es en persona.',
   },
   {
     name: 'Erik',
     initials: 'E',
-    role: 'Software, publicidad y marketing 360',
+    image: '/images/erik.jpeg',
+    linkedin: 'https://www.linkedin.com/in/erik-romero-mkt/',
+    role: 'Software, publicidad y estrategia para conseguir clientes',
     description: 'Más de 10 años creando software y campañas que convierten visitas en clientes.',
   },
 ];
@@ -194,32 +204,36 @@ export const ADDONS = [
 
 export const FAQ_ITEMS = [
   {
+    question: 'Ya me hicieron una web con el Kit Digital y no me ha servido. ¿En qué os diferenciáis?',
+    answer: 'Muchos clientes llegan con esa experiencia. La diferencia es que nosotros no usamos plantillas genéricas. Hacemos fotos reales de tu negocio, configuramos tu ficha de Google para que aparezcas en búsquedas locales y te damos un sistema para gestionar cada contacto. No es una web para cumplir el expediente: es una herramienta para que te lleguen clientes.',
+  },
+  {
     question: '¿Cuánto tiempo tarda en estar lista mi web?',
-    answer: 'Nuestro pack de inicio está listo en 10 días. Proyectos más complejos pueden tardar entre 4–8 semanas dependiendo del alcance.',
+    answer: '10 días. Proyectos más complejos pueden tardar entre 4–8 semanas dependiendo del alcance.',
   },
   {
     question: '¿Qué incluye el pack de inicio?',
-    answer: 'Incluye diseño y desarrollo web profesional (hasta 5 páginas), sesión de fotos en tu negocio, sistema de gestión de clientes, botón de WhatsApp, ficha de Google Business, textos legales, dominio, hosting y formación.',
+    answer: 'Web profesional (hasta 5 páginas), sesión de fotos en tu negocio, sistema para gestionar contactos, botón de WhatsApp, ficha de Google Business, textos legales, dominio, hosting y formación.',
   },
   {
-    question: '¿Qué es exactamente el sistema de gestión de clientes?',
-    answer: 'Es una herramienta sencilla donde ves todas las personas que te han contactado desde tu web o WhatsApp. Puedes anotar qué necesitan, marcar si les enviaste presupuesto y poner recordatorios para hacer seguimiento. Como una agenda inteligente para no perder ni un cliente.',
+    question: '¿La web y el dominio son míos de verdad?',
+    answer: 'Sí. El dominio se registra a tu nombre desde el primer día. Si algún día decides irte, te llevas todo. Sin ataduras.',
   },
   {
-    question: '¿Necesito conocimientos técnicos?',
-    answer: 'No, nosotros nos encargamos de todo. Además incluimos 30 minutos de formación para que puedas gestionar tu web y el sistema de clientes de forma autónoma.',
+    question: '¿Necesito saber de informática?',
+    answer: 'No. Nosotros nos encargamos de todo. Además incluimos 30 minutos de formación para que puedas gestionar tu web y el sistema de clientes tú solo.',
   },
   {
-    question: '¿Ofrecéis soporte después del lanzamiento?',
-    answer: 'Sí, estamos siempre disponibles para resolver dudas y hacer ajustes. Si necesitas soporte continuo, tenemos un plan de mantenimiento desde 59 €/mes.',
+    question: '¿Y si no funciona? ¿Qué garantía tengo?',
+    answer: 'Tienes 30 días de garantía. Si no es lo que esperabas, te devolvemos hasta el último céntimo. Antes de empezar te mostramos ejemplos reales y te explicamos exactamente qué vas a recibir.',
   },
   {
-    question: '¿Puedo añadir servicios adicionales después?',
-    answer: 'Por supuesto. Puedes empezar con el pack de inicio y añadir complementos como tienda online, reservas, gestión de redes sociales o publicidad en cualquier momento.',
+    question: '¿Puedo añadir cosas después?',
+    answer: 'Claro. Puedes empezar con el pack de inicio y añadir tienda online, reservas, redes sociales o publicidad cuando quieras.',
   },
   {
-    question: '¿Cómo mido los resultados?',
-    answer: 'Configuramos herramientas de analítica y te proporcionamos informes con métricas clave: visitas, solicitudes, llamadas y más.',
+    question: '¿Cómo sé si me llegan clientes?',
+    answer: 'Te decimos cuánta gente ha visto tu web, cuántos te han escrito y de dónde vienen. Con números claros, sin lío.',
   },
 ];
 
@@ -227,15 +241,17 @@ export const PORTFOLIO = [
   {
     name: 'Comoyuli Photography',
     type: 'Fotografía profesional',
-    description: 'Web de portfolio para estudio de fotografía de retratos en Madrid y Mallorca. Diseño minimalista con estética elegante que transmite la esencia de cada sesión.',
+    description: 'Web de portfolio para estudio de fotografía de retratos en Madrid y Mallorca. Diseño minimalista con estética elegante.',
     url: 'https://comoyuli.com',
+    image: '/images/portfolio-comoyuli.jpg',
     tags: ['Diseño web', 'Portfolio', 'Fotografía'],
   },
   {
     name: 'Interzoo Viriato',
     type: 'Veterinaria y peluquería canina',
-    description: 'Web completa para centro de cuidado de mascotas en Chamberí, Madrid. Incluye reserva de citas, catálogo de servicios y ficha de Google con más de 500 clientes satisfechos.',
+    description: 'Web para centro de cuidado de mascotas en Chamberí, Madrid. Reserva de citas, servicios y ficha de Google con más de 500 clientes.',
     url: 'https://interzooviriato.es',
+    image: '/images/portfolio-interzoo.jpg',
     tags: ['Diseño web', 'Google Business', 'Reservas'],
   },
 ];

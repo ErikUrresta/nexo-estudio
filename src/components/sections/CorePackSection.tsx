@@ -33,9 +33,9 @@ export default function CorePackSection() {
             className="mt-6 text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight"
             style={{ fontFamily: 'var(--font-cabinet)' }}
           >
-            Todo lo que necesitas para que te encuentren en Google
+            Esto es lo que te llevas por 490 &euro;
           </h2>
-          <p className="text-white/70 text-lg mt-4 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/80 text-lg mt-4 max-w-2xl mx-auto leading-relaxed">
             Tu web, tus fotos y un sistema para no perder ni un cliente. En 10 días, funcionando.
           </p>
         </motion.div>
@@ -59,7 +59,7 @@ export default function CorePackSection() {
                   <Icon className="w-6 h-6 text-brand-lime" />
                 </div>
                 <h3 className="text-white font-bold text-base">{feature.title}</h3>
-                <p className="text-white/60 text-sm mt-2 leading-relaxed">{feature.description}</p>
+                <p className="text-white/70 text-sm mt-2 leading-relaxed">{feature.description}</p>
               </motion.div>
             );
           })}
@@ -74,43 +74,48 @@ export default function CorePackSection() {
           viewport={{ once: true, amount: 0.3 }}
         >
           <div className="bg-white/10 backdrop-blur-sm rounded-3xl px-8 py-8 md:px-10 md:py-10">
-            <p className="text-white/50 text-xs uppercase tracking-widest text-center mb-6 font-semibold">
+            <p className="text-white/60 text-xs uppercase tracking-widest text-center mb-6 font-semibold">
               Lo que incluye por separado
             </p>
             <div className="space-y-3">
               {PACK_VALUE_BREAKDOWN.map((row) => (
                 <div key={row.item} className="flex justify-between items-center text-sm">
-                  <span className="text-white/70">{row.item}</span>
-                  <span className="text-white/50">{row.value}</span>
+                  <span className="text-white/80">{row.item}</span>
+                  <span className="text-white/60 line-through">{row.value}</span>
                 </div>
               ))}
             </div>
             <div className="border-t border-white/20 mt-5 pt-5 flex justify-between items-center">
-              <span className="text-white/70 font-semibold">Valor real</span>
-              <span className="text-white/50 line-through text-lg">{PACK_TOTAL_VALUE}</span>
+              <span className="text-white/80 font-semibold">Valor real</span>
+              <span className="text-white/70 line-through text-2xl">{PACK_TOTAL_VALUE}</span>
             </div>
 
             <div className="text-center mt-8">
-              <p className="text-white/50 text-xs uppercase tracking-wide">Tu precio</p>
-              <p
-                className="text-white font-extrabold text-5xl md:text-6xl mt-1"
-                style={{ fontFamily: 'var(--font-cabinet)' }}
-              >
-                {PACK_PRICE}
-              </p>
-              <p className="text-white/70 text-sm mt-1">+ IVA · pago único</p>
+              <p className="text-white/60 text-xs uppercase tracking-wide">Tu precio</p>
+              <div className="inline-block bg-brand-lime/15 rounded-2xl px-8 py-3 mt-2">
+                <p
+                  className="text-white font-extrabold text-5xl md:text-6xl"
+                  style={{ fontFamily: 'var(--font-cabinet)' }}
+                >
+                  {PACK_PRICE}
+                </p>
+              </div>
+              <p className="text-white/80 text-sm mt-2">+ IVA · pago único</p>
               <p className="text-brand-lime text-sm font-medium mt-3">
-                Sin permanencia · Web y dominio a tu nombre · Lista en 10 días
+                Con 2–3 clientes nuevos al mes, se paga solo en la primera semana.
+              </p>
+              <p className="text-white/60 text-xs mt-1">
+                Este mes quedan plazas limitadas
               </p>
               <div className="mt-6">
                 <Button href="#contacto" hasArrow size="lg">
-                  Reserva tu consulta gratis
+                  Quiero mi web — Consulta gratis
                 </Button>
               </div>
             </div>
           </div>
 
-          <p className="text-white/40 text-xs mt-8 max-w-lg mx-auto text-center">
+          <p className="text-white/50 text-xs mt-8 max-w-lg mx-auto text-center">
             No incluye: redacción de textos largos, tienda online ni gestión de redes (ver servicios adicionales).
           </p>
         </motion.div>

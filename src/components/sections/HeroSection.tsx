@@ -1,22 +1,15 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import { fadeUp } from '@/lib/animations';
 import Button from '@/components/ui/Button';
-import Blob from '@/components/decorative/Blob';
 import Sparkle from '@/components/decorative/Sparkle';
 import Container from '@/components/layout/Container';
 
 export default function HeroSection() {
   return (
     <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
-      <div className="absolute top-10 right-0 hidden md:block animate-float-slow opacity-50" aria-hidden="true">
-        <Blob color="#B8A5D5" size={500} />
-      </div>
-      <div className="absolute bottom-0 left-[-100px] hidden lg:block animate-float opacity-30" aria-hidden="true">
-        <Blob color="#B7D94A" size={300} />
-      </div>
-
       <Container className="relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
           <motion.div
@@ -32,7 +25,7 @@ export default function HeroSection() {
               variants={fadeUp}
               className="inline-flex items-center gap-2 bg-brand-purple/10 text-brand-purple rounded-full px-4 py-1.5 text-xs font-semibold"
             >
-              <span aria-hidden="true">⚡</span>
+              <span aria-hidden="true">&#9889;</span>
               <span>Solo aceptamos 5 proyectos nuevos al mes</span>
             </motion.div>
 
@@ -41,9 +34,9 @@ export default function HeroSection() {
               className="mt-6 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.05] text-brand-dark"
               style={{ fontFamily: 'var(--font-cabinet)' }}
             >
-              Cada día sin web, tus clientes eligen a tu{' '}
+              Tu competencia ya sale en Google.{' '}
               <span className="text-brand-purple relative">
-                competencia
+                Tú no.
                 <svg
                   className="absolute -bottom-2 left-0 w-full"
                   viewBox="0 0 200 12"
@@ -62,15 +55,16 @@ export default function HeroSection() {
 
             <motion.p
               variants={fadeUp}
-              className="mt-6 text-lg md:text-xl text-brand-dark/70 max-w-lg leading-relaxed"
+              className="mt-6 text-lg md:text-xl text-brand-dark/80 max-w-lg leading-relaxed"
             >
-              Web profesional con fotos de tu negocio, sistema para no perder
-              clientes y ficha de Google. Lista en 10 días por 490&nbsp;€ + IVA.
+              Te hacemos la web, vamos a tu local a hacerte fotos profesionales
+              y te montamos todo para que te encuentren en Google.
+              490&nbsp;&euro;&nbsp;+&nbsp;IVA. En 10 días la tienes.
             </motion.p>
 
             <motion.div variants={fadeUp} className="flex flex-wrap gap-4 mt-10">
               <Button href="#contacto" hasArrow size="lg">
-                Ver cómo quedaría mi web
+                Quiero mi web — Consulta gratis
               </Button>
               <Button href="#pack" variant="secondary" size="lg">
                 Qué incluye el pack
@@ -79,11 +73,11 @@ export default function HeroSection() {
 
             <motion.div
               variants={fadeUp}
-              className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-brand-dark/60"
+              className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-brand-dark/70"
             >
-              <span>✓ Pago único, sin permanencia</span>
-              <span>✓ La web es tuya</span>
-              <span>✓ Lista en 10 días</span>
+              <span>&#10003; Pago único, sin permanencia</span>
+              <span>&#10003; La web es tuya</span>
+              <span>&#10003; Lista en 10 días</span>
             </motion.div>
           </motion.div>
 
@@ -95,20 +89,23 @@ export default function HeroSection() {
             aria-hidden="true"
           >
             <div className="relative">
-              <div className="w-[300px] h-[300px] md:w-[400px] md:h-[400px] rounded-[60%_40%_50%_50%/50%_60%_40%_50%] bg-brand-purple flex items-center justify-center">
-                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 w-[200px] md:w-[260px]">
-                  <div className="bg-brand-dark rounded-xl p-4">
-                    <div className="flex gap-1.5 mb-3">
-                      <div className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                      <div className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
-                      <div className="w-2.5 h-2.5 rounded-full bg-green-400" />
+              <div className="w-[300px] h-[300px] md:w-[400px] md:h-[400px] rounded-3xl bg-brand-purple overflow-hidden flex items-center justify-center shadow-2xl">
+                {/* Browser mockup showing real portfolio work */}
+                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 w-[260px] md:w-[340px]">
+                  <div className="bg-brand-dark rounded-xl overflow-hidden">
+                    <div className="flex gap-1.5 px-3 py-2">
+                      <div className="w-2 h-2 rounded-full bg-red-400" />
+                      <div className="w-2 h-2 rounded-full bg-yellow-400" />
+                      <div className="w-2 h-2 rounded-full bg-green-400" />
                     </div>
-                    <div className="space-y-2">
-                      <div className="h-2 bg-brand-lime/40 rounded w-3/4" />
-                      <div className="h-2 bg-brand-light-purple/40 rounded w-1/2" />
-                      <div className="h-2 bg-brand-lime/30 rounded w-5/6" />
-                      <div className="h-2 bg-white/20 rounded w-2/3" />
-                    </div>
+                    <Image
+                      src="/images/portfolio-interzoo.jpg"
+                      alt="Ejemplo de web para negocio local"
+                      width={340}
+                      height={200}
+                      className="w-full h-auto"
+                      priority
+                    />
                   </div>
                 </div>
               </div>

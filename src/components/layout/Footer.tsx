@@ -12,17 +12,17 @@ export default function Footer() {
             <a href="#" className="text-white font-extrabold text-2xl tracking-tight" style={{ fontFamily: 'var(--font-cabinet)' }}>
               nexo <span className="text-brand-lime">estudio</span>
             </a>
-            <p className="text-white/50 text-sm mt-4 leading-relaxed">
+            <p className="text-white/70 text-sm mt-4 leading-relaxed">
               Web profesional, fotos y gestión de clientes para tu negocio. Todo listo en 10 días.
             </p>
             <div className="flex gap-4 mt-6">
-              <a href="#" className="text-white/50 hover:text-brand-lime transition-colors" aria-label="Web">
+              <a href="#" className="text-white/70 hover:text-brand-lime transition-colors" aria-label="Web">
                 <Globe className="w-5 h-5" />
               </a>
-              <a href="#" className="text-white/50 hover:text-brand-lime transition-colors" aria-label="Links">
+              <a href="#" className="text-white/70 hover:text-brand-lime transition-colors" aria-label="Links">
                 <Link2 className="w-5 h-5" />
               </a>
-              <a href="#" className="text-white/50 hover:text-brand-lime transition-colors" aria-label="Email">
+              <a href="#" className="text-white/70 hover:text-brand-lime transition-colors" aria-label="Email">
                 <Mail className="w-5 h-5" />
               </a>
             </div>
@@ -34,7 +34,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {FOOTER_SERVICES.map((service) => (
                 <li key={service}>
-                  <a href="#servicios" className="text-white/50 text-sm hover:text-brand-lime transition-colors">
+                  <a href="#servicios" className="text-white/70 text-sm hover:text-brand-lime transition-colors">
                     {service}
                   </a>
                 </li>
@@ -48,7 +48,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {FOOTER_COMPANY.map((item) => (
                 <li key={item.label}>
-                  <a href={item.href} className="text-white/50 text-sm hover:text-brand-lime transition-colors">
+                  <a href={item.href} className="text-white/70 text-sm hover:text-brand-lime transition-colors">
                     {item.label}
                   </a>
                 </li>
@@ -59,7 +59,7 @@ export default function Footer() {
           {/* Contacto */}
           <div>
             <h4 className="text-white font-semibold text-sm mb-4">Contacto</h4>
-            <ul className="space-y-3 text-white/50 text-sm">
+            <ul className="space-y-3 text-white/70 text-sm">
               <li>hola@nexoestudio.com</li>
               <li>+34 612 345 678</li>
               <li>Madrid, España</li>
@@ -68,8 +68,8 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-white/40 text-sm">&copy; 2026 nexo estudio. Todos los derechos reservados.</p>
-          <div className="flex gap-6 text-white/40 text-sm">
+          <p className="text-white/60 text-sm">&copy; 2026 nexo estudio. Todos los derechos reservados.</p>
+          <div className="flex gap-6 text-white/60 text-sm">
             <a href="#" className="hover:text-white/60 transition-colors">Política de privacidad</a>
             <a href="#" className="hover:text-white/60 transition-colors">Términos y condiciones</a>
           </div>

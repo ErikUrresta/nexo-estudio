@@ -26,7 +26,7 @@ export default function Button({
 
   const variants = {
     primary:
-      'bg-brand-lime text-brand-dark hover:bg-brand-lime-hover hover:scale-[1.03]',
+      'bg-brand-lime text-brand-dark hover:bg-brand-lime-hover hover:scale-[1.03] shadow-lg shadow-brand-lime/30',
     secondary:
       'bg-transparent text-brand-purple border-2 border-brand-purple hover:bg-brand-purple hover:text-white',
   };

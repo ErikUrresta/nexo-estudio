@@ -32,15 +32,15 @@ export default function Navbar() {
 
         <div className="hidden md:block">
           <Button href="#contacto" hasArrow>
-            Contáctanos
+            Pide tu consulta gratis
           </Button>
         </div>
 
         {/* Mobile Toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="md:hidden text-brand-dark p-2"
-          aria-label="Menu"
+          aria-label="Menú"
+          className="md:hidden text-brand-dark p-3"
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -67,7 +67,7 @@ export default function Navbar() {
               </a>
             ))}
             <Button href="#contacto" hasArrow onClick={() => setMobileOpen(false)}>
-              Contáctanos
+              Pide tu consulta gratis
             </Button>
           </motion.div>
         )}

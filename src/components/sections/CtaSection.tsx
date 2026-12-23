@@ -28,14 +28,14 @@ export default function CtaSection() {
               className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight max-w-3xl mx-auto"
               style={{ fontFamily: 'var(--font-cabinet)' }}
             >
-              Reserva 15 minutos y te ensenamos como quedaria tu web
+              Reserva 15 minutos y te enseñamos cómo quedaría tu web
             </h2>
-            <p className="text-white/70 text-lg mt-4 max-w-2xl mx-auto leading-relaxed">
-              490&#8364; + IVA &middot; Pago unico &middot; Sin permanencia &middot; Lista en 10 dias
+            <p className="text-white/80 text-lg mt-4 max-w-2xl mx-auto leading-relaxed">
+              490 &euro; + IVA &middot; Pago único &middot; Sin permanencia &middot; Lista en 10 días
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-10">
               <Button href="#contacto" hasArrow size="lg">
-                Reservar mi consulta gratis
+                Quiero mi web — Consulta gratis
               </Button>
             </div>
           </div>

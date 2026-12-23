@@ -19,9 +19,9 @@ export default function ProcessSection() {
     <section id="proceso" className="bg-brand-cream py-20 md:py-28">
       <Container>
         <SectionHeading
-          badge="Proceso"
-          title="Así trabajamos"
-          description="De la reunión inicial a tu web publicada en solo 10 días."
+          badge="Sin líos"
+          title="Tú abres la puerta. Nosotros hacemos el resto."
+          description="De la primera llamada a tu web funcionando: 10 días."
         />
 
         <motion.div
@@ -59,7 +59,7 @@ export default function ProcessSection() {
                     <h3 className="mt-1 text-lg font-bold text-brand-dark">
                       {step.title}
                     </h3>
-                    <p className="mt-2 text-sm text-brand-dark/60 leading-relaxed max-w-xs lg:mx-auto">
+                    <p className="mt-2 text-sm text-brand-dark/70 leading-relaxed max-w-xs lg:mx-auto">
                       {step.description}
                     </p>
                   </div>
